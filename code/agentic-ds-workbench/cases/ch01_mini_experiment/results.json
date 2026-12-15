@@ -1,0 +1,29 @@
+{
+  "models": {
+    "dummy_prior": {
+      "accuracy": 0.962,
+      "positive_predictions_count": 0,
+      "roc_auc": 0.5
+    },
+    "logreg_age": {
+      "accuracy": 0.962,
+      "positive_predictions_count": 0,
+      "roc_auc": 0.466025
+    },
+    "logreg_age_onehot": {
+      "accuracy": 0.962,
+      "positive_predictions_count": 0,
+      "roc_auc": 0.473587
+    }
+  },
+  "n_dropped": 0,
+  "n_rows": 5000,
+  "split": {
+    "check_rows": 1500,
+    "check_source_row_min": 3500,
+    "check_yes_rate": 0.038,
+    "train_rows": 3500,
+    "train_source_row_max": 3499,
+    "train_yes_rate": 0.025143
+  }
+}

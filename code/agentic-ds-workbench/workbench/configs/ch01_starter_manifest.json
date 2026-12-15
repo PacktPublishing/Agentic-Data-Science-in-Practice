@@ -1,0 +1,41 @@
+{
+  "schema_version": "3.0.0",
+  "chapter": "ch01",
+  "title": "Chapter 1 Starter Workbench Manifest",
+  "evaluation_isolation": "OPEN_DATA_PRACTICE",
+  "starter_scaffold_files": [
+    "pyproject.toml",
+    "uv.lock",
+    "workbench/README.md",
+    "workbench/configs/claude_session_checklist.md",
+    "cases/ch01_mini_experiment/ch01_prompt.md",
+    "cases/ch01_mini_experiment/experiment_log.template.md",
+    "cases/ch01_mini_experiment/delegation_audit.template.md",
+    "evidence/.gitkeep"
+  ],
+  "read_only_input_fixtures": [
+    "exercises/ch01/ch01_preview_slice.csv"
+  ],
+  "guided_walkthrough_fixtures": [
+    "exercises/ch01/ch01_constructed_fault/run_mini_experiment_faulty.py"
+  ],
+  "post_task1_exercise_fixtures": [
+    "exercises/ch01/ch01_audit_candidate.py",
+    "exercises/ch01/ch01_inconclusive_brief.md"
+  ],
+  "author_reference_artifacts": [
+    "cases/ch01_mini_experiment/run_mini_experiment.py",
+    "cases/ch01_mini_experiment/results.json",
+    "cases/ch01_mini_experiment/ch01_supplementary_checks.py",
+    "cases/ch01_mini_experiment/results_supplementary.json",
+    "cases/ch01_mini_experiment/experiment_log.md",
+    "cases/ch01_mini_experiment/delegation_audit.md"
+  ],
+  "starter_copy_instructions": [
+    "Create an empty directory next to your companion clone (for example, mkdir ch01-starter && cd ch01-starter) and initialize git (git init).",
+    "Run python3 ../agentic-ds-workbench/workbench/configs/make_ch01_starter.py . to copy starter_scaffold_files, read_only_input_fixtures, and guided_walkthrough_fixtures preserving relative paths and renaming *.template.md to experiment_log.md and delegation_audit.md.",
+    "Do NOT copy post_task1_exercise_fixtures yet so Task 1 Claude Code sessions cannot read Tasks 2 and 3 upfront.",
+    "Run uv sync --frozen, verify .venv/bin/python -c 'import pandas, sklearn, threadpoolctl' and claude --permission-mode default (per Appendix A), then commit the clean baseline before launching Task 1.",
+    "After completing Task 1, run the same helper with --post-task1 to copy post_task1_exercise_fixtures for Tasks 2 and 3."
+  ]
+}

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 48 960 226" width="960" height="226" role="img" aria-labelledby="fig11-title fig11-desc">
+  <title id="fig11-title">Figure 1.1: The 10-Chapter Reusable Workbench Evolution Map</title>
+  <desc id="fig11-desc">Grayscale horizontal four-stage flow showing cumulative evolution of agentic-ds-workbench across Part I Launch, Part II Automate, Part III Reuse and Forecast, and Part IV Harden and Transfer.</desc>
+  <defs>
+    <marker id="arrow-solid" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#111111" />
+    </marker>
+    <pattern id="hatch-light" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#ffffff" />
+      <path d="M 0,12 L 12,0 M -3,3 L 3,-3 M 9,15 L 15,9" stroke="#666666" stroke-width="0.7" />
+    </pattern>
+    <pattern id="hatch-diag" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#f2f2f2" />
+      <path d="M 0,8 L 8,0 M -2,2 L 2,-2 M 6,10 L 10,6" stroke="#666666" stroke-width="1.1" />
+    </pattern>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="400" fill="#ffffff" />
+
+  <!-- Stage 1: Part I Launch (Ch. 1-2) -->
+  <g id="stage-1">
+    <rect x="24" y="66" width="204" height="190" fill="#ffffff" stroke="#111111" stroke-width="1" />
+    <text x="126" y="92" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111111">Part I: Launch</text>
+    <rect x="38" y="117" width="176" height="24" fill="#f2f2f2" stroke="#111111" stroke-width="1" />
+    <text x="126" y="133" text-anchor="middle" font-family="Courier New, monospace" font-size="10" font-weight="bold" fill="#111111">[Setup &amp; Boundaries]</text>
+    <line x1="38" y1="150" x2="214" y2="150" stroke="#d9d9d9" stroke-width="1" />
+    <text x="40" y="170" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#111111">+ Claude Code + approval gates</text>
+    <text x="40" y="190" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#111111">+ Plan, write &amp; run gates</text>
+    <text x="40" y="210" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#111111">+ Notebooks, SQL &amp; context</text>
+    <text x="126" y="241" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#666666">Scope: Early preview slice</text>
+  </g>
+
+  <!-- Connector 1 -> 2 -->
+  <line x1="228" y1="161" x2="255" y2="161" stroke="#111111" stroke-width="1.8" marker-end="url(#arrow-solid)" />
+
+  <!-- Stage 2: Part II Automate (Ch. 3-5) -->
+  <g id="stage-2">
+    <rect x="260" y="66" width="204" height="190" fill="url(#hatch-light)" stroke="#111111" stroke-width="1.8" />
+    <rect x="270" y="76" width="184" height="170" fill="#ffffff" stroke="#d9d9d9" stroke-width="1" />
+    <text x="362" y="96" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#111111">Part II: Automate</text>
+    <rect x="278" y="121" width="168" height="24" fill="#f2f2f2" stroke="#111111" stroke-width="1" />
+    <text x="362" y="137" text-anchor="middle" font-family="Courier New, monospace" font-size="10" font-weight="bold" fill="#111111">[Banking: Audited UCI]</text>
+    <line x1="278" y1="154" x2="446" y2="154" stroke="#d9d9d9" stroke-width="1" />
+    <text x="280" y="173" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#111111">+ Provenance &amp; leak audits</text>
+    <text x="280" y="192" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#111111">+ Tested baselines &amp; logs</text>
+    <text x="280" y="211" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#111111">+ Budgeted parallel runs</text>
+    <text x="362" y="238" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#666666">Domain 1: Banking</text>
+  </g>
+
+  <!-- Connector 2 -> 3 -->
+  <line x1="464" y1="161" x2="491" y2="161" stroke="#111111" stroke-width="1.8" marker-end="url(#arrow-solid)" />
+
+  <!-- Stage 3: Part III Reuse & Forecast (Ch. 6-8) -->
+  <g id="stage-3">
+    <rect x="496" y="66" width="204" height="190" fill="url(#hatch-diag)" stroke="#111111" stroke-width="1.5" />
+    <rect x="501" y="71" width="194" height="180" fill="none" stroke="#111111" stroke-width="1.5" />
+    <rect x="510" y="80" width="176" height="162" fill="#ffffff" stroke="#111111" stroke-width="0.9" />
+    <text x="598" y="99" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#111111">Part III: Reuse &amp; Forecast</text>
+    <rect x="516" y="122" width="164" height="24" fill="#f2f2f2" stroke="#111111" stroke-width="1" />
+    <text x="598" y="138" text-anchor="middle" font-family="Courier New, monospace" font-size="9.5" font-weight="bold" fill="#111111">[Skills + Retail: 8 cols]</text>
+    <line x1="518" y1="154" x2="678" y2="154" stroke="#d9d9d9" stroke-width="1" />
+    <text x="518" y="173" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#111111">+ Reusable skill packages</text>
+    <text x="518" y="192" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#111111">+ Ordered demand splits</text>
+    <text x="518" y="211" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#111111">+ Forecast benchmarks</text>
+    <text x="598" y="235" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#666666">Domain 2: Retail Forecasting</text>
+  </g>
+
+  <!-- Connector 3 -> 4 -->
+  <line x1="700" y1="161" x2="727" y2="161" stroke="#111111" stroke-width="1.8" marker-end="url(#arrow-solid)" />
+
+  <!-- Stage 4: Part IV Harden & Transfer (Ch. 9-10) -->
+  <g id="stage-4">
+    <rect x="732" y="66" width="204" height="190" fill="#d9d9d9" stroke="#111111" stroke-width="2.5" />
+    <rect x="743" y="77" width="182" height="168" fill="#ffffff" stroke="#111111" stroke-width="1.2" />
+    <text x="834" y="97" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#111111">Part IV: Harden &amp; Transfer</text>
+    <rect x="748" y="121" width="172" height="24" fill="#f2f2f2" stroke="#111111" stroke-width="1" />
+    <text x="834" y="137" text-anchor="middle" font-family="Courier New, monospace" font-size="8.6" font-weight="bold" fill="#111111">[Starter Kit + Churn: 14 cols]</text>
+    <line x1="752" y1="154" x2="916" y2="154" stroke="#d9d9d9" stroke-width="1" />
+    <text x="752" y="173" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#111111">+ Team kit &amp; clean reruns</text>
+    <text x="752" y="192" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#111111">+ Read-only local SQL guard</text>
+    <text x="752" y="211" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#111111">+ Minimal-scaffold transfer</text>
+    <text x="834" y="236" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9.5" font-style="italic" fill="#666666">Domain 3: Customer Churn</text>
+  </g>
+
+</svg>

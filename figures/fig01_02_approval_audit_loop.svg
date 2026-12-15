@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 52 960 474" width="960" height="474" role="img" aria-labelledby="fig12-title fig12-desc">
+  <title id="fig12-title">Figure 1.2: Human Approval-Gated Agent Loop and Analytical Audit Gate</title>
+  <desc id="fig12-desc">Grayscale clockwise closed-loop workflow showing Human Bounded Prompt, Agent Plan, three dashed operational Human Gates, Tool Call Request, Diff or Command Output, a double-bordered Analytical Audit Gate diamond splitting into Valid Accept versus Exit 0 not equal to Valid rejection loop.</desc>
+  <defs>
+    <marker id="arrow-solid" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#111111" />
+    </marker>
+    <marker id="arrow-thick" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#111111" />
+    </marker>
+    <pattern id="audit-hatch" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#f2f2f2" />
+      <path d="M 0,8 L 8,0 M -2,2 L 2,-2 M 6,10 L 10,6" stroke="#666666" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect x="0" y="52" width="960" height="474" fill="#ffffff" />
+
+  <!-- Step 1: Human Bounded Prompt -->
+  <g id="step-1">
+    <rect x="36" y="98" width="182" height="72" fill="#ffffff" stroke="#111111" stroke-width="1.8" />
+    <text x="127" y="124" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#111111">1. Human Bounded Prompt</text>
+    <text x="127" y="142" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#666666">Scope, split rules, target</text>
+    <text x="127" y="157" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#666666">files &amp; pause condition</text>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="218" y1="134" x2="249" y2="134" stroke="#111111" stroke-width="1.5" marker-end="url(#arrow-solid)" />
+
+  <!-- Step 2: Agent Plan -->
+  <g id="step-2">
+    <rect x="252" y="98" width="144" height="72" fill="#ffffff" stroke="#111111" stroke-width="1.8" />
+    <text x="324" y="124" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#111111">2. Agent Plan</text>
+    <text x="324" y="142" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#666666">Inspect schema &amp;</text>
+    <text x="324" y="157" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#666666">propose edits/cmd</text>
+  </g>
+
+  <!-- Bus Left: Agent Plan -> Operational Human Gates -->
+  <path d="M 396 134 L 418 134 M 418 90 L 418 178 M 418 90 L 434 90 M 418 134 L 434 134 M 418 178 L 434 178" fill="none" stroke="#111111" stroke-width="1.5" />
+  <line x1="428" y1="90" x2="435" y2="90" stroke="#111111" stroke-width="1.5" marker-end="url(#arrow-solid)" />
+  <line x1="428" y1="134" x2="435" y2="134" stroke="#111111" stroke-width="1.5" marker-end="url(#arrow-solid)" />
+  <line x1="428" y1="178" x2="435" y2="178" stroke="#111111" stroke-width="1.5" marker-end="url(#arrow-solid)" />
+
+  <!-- Three Dashed Human Operational Gates -->
+  <g id="human-gates">
+    <rect x="438" y="72" width="214" height="36" fill="#f2f2f2" stroke="#111111" stroke-width="1.2" stroke-dasharray="5,3" />
+    <text x="545" y="86" text-anchor="middle" font-family="Courier New, monospace" font-size="9" font-weight="bold" fill="#666666">[HUMAN GATE]</text>
+    <text x="545" y="101" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#111111">Gate 1: Plan &amp; Scope</text>
+
+    <rect x="438" y="116" width="214" height="36" fill="#f2f2f2" stroke="#111111" stroke-width="1.2" stroke-dasharray="5,3" />
+    <text x="545" y="130" text-anchor="middle" font-family="Courier New, monospace" font-size="9" font-weight="bold" fill="#666666">[HUMAN GATE]</text>
+    <text x="545" y="145" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#111111">Gate 2: Write Diff</text>
+
+    <rect x="438" y="160" width="214" height="36" fill="#f2f2f2" stroke="#111111" stroke-width="1.2" stroke-dasharray="5,3" />
+    <text x="545" y="174" text-anchor="middle" font-family="Courier New, monospace" font-size="9" font-weight="bold" fill="#666666">[HUMAN GATE]</text>
+    <text x="545" y="189" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#111111">Gate 3: Execute Cmd</text>
+  </g>
+
+  <!-- Bus Right: Operational Human Gates -> Tool Call Request -->
+  <path d="M 652 90 L 672 90 M 652 134 L 672 134 M 652 178 L 672 178 M 672 90 L 672 178" fill="none" stroke="#111111" stroke-width="1.5" />
+  <line x1="672" y1="134" x2="701" y2="134" stroke="#111111" stroke-width="1.5" marker-end="url(#arrow-solid)" />
+
+  <!-- Step 3: Tool Call Request -->
+  <g id="step-3">
+    <rect x="704" y="98" width="216" height="72" fill="#ffffff" stroke="#111111" stroke-width="1.8" />
+    <text x="812" y="124" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#111111">3. Tool Call Request</text>
+    <text x="812" y="142" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#666666">Proposed write edit or</text>
+    <text x="812" y="157" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#666666">local CPU shell command</text>
+  </g>
+
+  <!-- Arrow 3 -> 4 (clockwise down) -->
+  <line x1="812" y1="170" x2="812" y2="249" stroke="#111111" stroke-width="1.5" marker-end="url(#arrow-solid)" />
+  <text x="822" y="214" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#666666">Executes</text>
+
+  <!-- Step 4: Diff / Command Output -->
+  <g id="step-4">
+    <rect x="704" y="252" width="216" height="76" fill="#ffffff" stroke="#111111" stroke-width="1.8" />
+    <text x="812" y="279" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#111111">4. Diff / Command Output</text>
+    <text x="812" y="297" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#666666">git diff, stdout metrics,</text>
+    <text x="812" y="312" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" fill="#666666">&amp; exit status (e.g., Exit 0)</text>
+  </g>
+
+  <!-- Arrow 4 -> 5 (clockwise right to left) -->
+  <line x1="704" y1="290" x2="619" y2="290" stroke="#111111" stroke-width="1.5" marker-end="url(#arrow-solid)" />
+
+  <!-- Step 5: Analytical Audit Gate (Heavy Double-Bordered Diamond) -->
+  <g id="step-5">
+    <polygon points="488,220 616,290 488,360 360,290" fill="url(#audit-hatch)" stroke="#111111" stroke-width="2.5" />
+    <polygon points="488,228 604,290 488,352 372,290" fill="none" stroke="#111111" stroke-width="1.4" />
+    <rect x="424" y="267" width="128" height="46" fill="#ffffff" stroke="#111111" stroke-width="1.1" />
+    <text x="488" y="282" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#111111">5. Analytical</text>
+    <text x="488" y="296" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#111111">Audit Gate</text>
+    <text x="488" y="308" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="9" fill="#666666">Rows, order &amp; baseline</text>
+  </g>
+
+  <!-- Exit A: Valid -> Log & Keep (Solid Downward Arrow) -->
+  <line x1="488" y1="360" x2="488" y2="392" stroke="#111111" stroke-width="1.8" marker-end="url(#arrow-solid)" />
+  <text x="498" y="381" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#111111">Valid -&gt; Log &amp; Keep</text>
+
+  <g id="step-6a">
+    <rect x="364" y="396" width="248" height="52" fill="#ffffff" stroke="#111111" stroke-width="2" />
+    <text x="488" y="417" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#111111">6a. Accept: Log &amp; Keep</text>
+    <text x="488" y="434" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#666666">Update experiment_log.md &amp; git commit</text>
+  </g>
+
+  <!-- Exit B: Exit 0 != Valid -> Audit & Fix (Thick Dashed Loopback Arrow) -->
+  <line x1="360" y1="290" x2="222" y2="290" stroke="#111111" stroke-width="2.4" stroke-dasharray="7,4" marker-end="url(#arrow-thick)" />
+  <text x="294" y="272" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10.5" font-weight="bold" fill="#111111">Exit 0 != Valid</text>
+  <text x="294" y="284" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#111111">Audit &amp; Fix</text>
+
+  <g id="step-6b">
+    <rect x="36" y="254" width="182" height="72" fill="#f2f2f2" stroke="#111111" stroke-width="1.8" stroke-dasharray="6,3" />
+    <text x="127" y="279" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="11.5" font-weight="bold" fill="#111111">6b. Revise: Audit &amp; Fix</text>
+    <text x="127" y="297" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#666666">Write delegation_audit.md,</text>
+    <text x="127" y="312" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#666666">patch diff &amp; tighten brief</text>
+  </g>
+
+  <!-- Thick Dashed Arrow Looping Up Back to Step 1 -->
+  <line x1="127" y1="254" x2="127" y2="174" stroke="#111111" stroke-width="2.4" stroke-dasharray="7,4" marker-end="url(#arrow-thick)" />
+  <text x="137" y="218" font-family="Helvetica, Arial, sans-serif" font-size="10" font-weight="bold" fill="#111111">Tightened Brief</text>
+
+  <!-- Bottom Legend Bar -->
+  <rect x="36" y="464" width="884" height="46" fill="#f2f2f2" stroke="#666666" stroke-width="1" />
+
+  <!-- Legend 1 -->
+  <line x1="52" y1="487" x2="86" y2="487" stroke="#111111" stroke-width="1.6" marker-end="url(#arrow-solid)" />
+  <text x="96" y="491" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#111111">Execution / Valid Accept</text>
+
+  <!-- Legend 2 -->
+  <rect x="242" y="478" width="24" height="18" fill="#ffffff" stroke="#111111" stroke-width="1.2" stroke-dasharray="4,2" />
+  <text x="274" y="491" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#111111">[HUMAN GATE] Approval Boundary</text>
+
+  <!-- Legend 3 -->
+  <polygon points="484,475 500,487 484,499 468,487" fill="url(#audit-hatch)" stroke="#111111" stroke-width="2" />
+  <polygon points="484,479 494,487 484,495 474,487" fill="none" stroke="#111111" stroke-width="1" />
+  <text x="508" y="491" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#111111">Analytical Audit Gate</text>
+
+  <!-- Legend 4 -->
+  <line x1="654" y1="487" x2="692" y2="487" stroke="#111111" stroke-width="2.4" stroke-dasharray="6,3" marker-end="url(#arrow-thick)" />
+  <text x="702" y="491" font-family="Helvetica, Arial, sans-serif" font-size="10" fill="#111111">Exit 0 != Valid Rejection Loop</text>
+</svg>

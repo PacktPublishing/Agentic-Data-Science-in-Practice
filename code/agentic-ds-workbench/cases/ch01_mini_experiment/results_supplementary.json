@@ -1,0 +1,45 @@
+{
+  "bootstrap_check_window": {
+    "age_only_auc_95_ci": [
+      0.3908,
+      0.5517
+    ],
+    "age_only_auc_point": 0.466025,
+    "demographic_auc_95_ci": [
+      0.3989,
+      0.5526
+    ],
+    "demographic_auc_point": 0.473587,
+    "method_note": "Row-wise percentile bootstrap on fixed-model early_check predictions; assumes check rows are exchangeable despite measured order drift (2.51% -> 3.80%) and unverified repeat callers. Intervals spanning 0.50 motivate caution rather than proving zero signal.",
+    "n_boot": 2000,
+    "n_check_positives": 57,
+    "n_check_rows": 1500,
+    "refit_per_replicate": false,
+    "seed": 42
+  },
+  "input_slice": "exercises/ch01/ch01_preview_slice.csv",
+  "shuffle_50_seed_sweep": {
+    "accuracy_range": [
+      0.9633,
+      0.9807
+    ],
+    "n_seeds": 50,
+    "roc_auc_median": 0.5215,
+    "roc_auc_range": [
+      0.4311,
+      0.5985
+    ],
+    "seed_42": {
+      "accuracy": 0.97,
+      "check_positive_rate": 0.03,
+      "check_positives": 45,
+      "check_rows": 1500,
+      "positive_predictions_count": 0,
+      "roc_auc": 0.508186
+    },
+    "seeds_tested": [
+      0,
+      49
+    ]
+  }
+}

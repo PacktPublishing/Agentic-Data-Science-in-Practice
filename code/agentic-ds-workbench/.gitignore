@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+mlruns/
+data/dev/*.duckdb
+data/dev/*.duckdb.wal
+data/dev/*.parquet
+cases/*/runs/*/audit_inputs/*.parquet
+outputs/
+*.tmp
+.DS_Store
+runs/ch04_failure.log
+runs/ch04_diagnosis.md
+.claude/worktrees/
+cases/banking/runs/ch05_parallel/rerun_summary.csv

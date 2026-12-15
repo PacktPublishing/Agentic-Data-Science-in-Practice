@@ -1,0 +1,39 @@
+[project]
+name = "agentic-ds-workbench"
+version = "0.1.0"
+description = "Companion verification-gated data science workbench for Agentic Data Science in Practice"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "pandas>=2.2,<3.2",
+    "numpy>=2.0,<2.5",
+    "scipy>=1.14,<1.17",
+    "scikit-learn>=1.6,<1.9",
+    "threadpoolctl>=3.5,<4.0",
+    "openpyxl>=3.1,<3.2",
+    "pyarrow>=18.0,<21.0",
+    "duckdb>=1.2,<1.6",
+    "jupytext>=1.16,<2.0",
+    "jupyterlab>=4.3,<5.0",
+    "ipykernel>=6.29,<7.0",
+    "nbconvert>=7.16,<8.0",
+    "nbstripout>=0.8,<1.0",
+    "mlflow>=2.18,<3.0",
+    "jsonschema>=4.23,<5.0",
+    "pyyaml>=6.0,<7.0",
+    "mcp>=1.2,<2.0",
+    "pytest>=8.3,<9.0",
+    "matplotlib>=3.9,<4.0",
+    "optuna>=4.1,<5.0",
+]
+
+[tool.uv]
+default-groups = ["stage-a-mcp"]
+
+[dependency-groups]
+stage-a-mcp = [
+    "mcp-server-motherduck>=1.0.8,<2.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "cases"]
+pythonpath = ["."]
